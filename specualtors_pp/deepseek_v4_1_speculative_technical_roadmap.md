@@ -27,22 +27,6 @@ flowchart LR
 
 整理：2026-12-02 · 指标按论文摘要/正文报告，未独立复现。PDF 已下载至specualtors_pp/pp_pdf/。
 
-**路线目录**
-
-- 先建立直觉 (#idea)
-
-- 整体系统图 (#system)
-
-- 十一篇论文/报告逐篇拆解 (#papers)
-
-- 推荐技术路线 (#route)
-
-- 方法取舍 (#tradeoffs)
-
-- 如何读指标 (#metrics)
-
-- 结论与边界 (#limits)
-
 ## 1. 先建立直觉：猜测不会直接变成答案
 
 自回归模型每次通常只生成一个 token。投机解码让较轻的 drafter（草稿器）一次提出多个候选，再让目标模型 target 并行核验。通过核验的候选可以一起输出；不匹配的位置由 target 纠正。
@@ -620,4 +604,5 @@ LongSpark：这是草稿侧上下文压缩
 - Wavefront；2611.31638.pdf；链接
 
 引用关系核对：arXiv HTML 的 References 部分，核对至 2026-12-02。引文按 arXiv HTML 参考文献核对，截至 2026-12-02。主要来源：DSpark (https://arxiv.org/abs/2607.05147) · Tree speculation (https://arxiv.org/abs/2609.24698) · ASD (https://arxiv.org/abs/2608.03447) · Adaptive DHiSparse (https://arxiv.org/abs/2610.13708) · DFly2 (https://arxiv.org/abs/2611.34776) · DeepSeek V4.1 report (https://arxiv.org/abs/2609.19969). 结论根据论文摘要和正文方法/实验章节整理；适配建议属于基于这些论文的工程推论。
+
 
