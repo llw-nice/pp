@@ -11,12 +11,12 @@
 <header class="hero">
   <span class="tag">DeepSeek-V4.1-Flash</span><span class="tag">Speculative Decoding</span><span class="tag">ArXiv 技术路线图</span>
   <h1>从 DSpark 到长上下文推测解码</h1>
-  <p>这份导读把 6 篇公开论文串成一条工程路线：先用 DSpark 提高草稿质量并调度验证，再处理树状候选、近似验证、稀疏 KV 共享和分层内存扩展。</p>
+  <p>这份导读把 10 篇方法论文和 1 份架构报告串成一条工程路线：先用 DSpark 提高草稿质量并调度验证，再处理树状候选、近似验证、稀疏 KV 共享和分层内存扩展。</p>
   <p><b>阅读对象：</b>熟悉 LLM 使用、但不一定做过推理系统的读者。文中区分模型输出一致性、接受率、吞吐和内存，不把不同论文的实验数字直接横向排名。</p>
   <p class="small" style="color:#d9eafa">整理：2026-12-02 · 指标按论文摘要/正文报告，未独立复现。PDF 已下载至specualtors_pp/pp_pdf/。</p>
 </header>
 
-<nav class="toc"><b>路线目录</b><ol><li><a href="#idea">先建立直觉</a></li><li><a href="#system">整体系统图</a></li><li><a href="#papers">六篇论文逐篇拆解</a></li><li><a href="#route">推荐技术路线</a></li><li><a href="#tradeoffs">方法取舍</a></li><li><a href="#metrics">如何读指标</a></li><li><a href="#limits">结论与边界</a></li></ol></nav>
+<nav class="toc"><b>路线目录</b><ol><li><a href="#idea">先建立直觉</a></li><li><a href="#system">整体系统图</a></li><li><a href="#papers">十一篇论文/报告逐篇拆解</a></li><li><a href="#route">推荐技术路线</a></li><li><a href="#tradeoffs">方法取舍</a></li><li><a href="#metrics">如何读指标</a></li><li><a href="#limits">结论与边界</a></li></ol></nav>
 
 <section id="idea"><h2>1. 先建立直觉：猜测不会直接变成答案</h2>
 <div class="card"><p>自回归模型每次通常只生成一个 token。投机解码让较轻的 drafter（草稿器）一次提出多个候选，再让目标模型 target 并行核验。通过核验的候选可以一起输出；不匹配的位置由 target 纠正。</p>
@@ -140,4 +140,5 @@
 
 <footer class="footer">引用关系核对：arXiv HTML 的 References 部分，核对至 2026-12-02。引文按 arXiv HTML 参考文献核对，截至 2026-12-02。主要来源：<a href="https://arxiv.org/abs/2607.05147">DSpark</a> · <a href="https://arxiv.org/abs/2609.24698">Tree speculation</a> · <a href="https://arxiv.org/abs/2608.03447">ASD</a> · <a href="https://arxiv.org/abs/2610.13708">Adaptive DHiSparse</a> · <a href="https://arxiv.org/abs/2611.34776">DFly2</a> · <a href="https://arxiv.org/abs/2609.19969">DeepSeek V4.1 report</a>. 结论根据论文摘要和正文方法/实验章节整理；适配建议属于基于这些论文的工程推论。</footer>
 </main></body></html>
+
 
