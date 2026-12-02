@@ -107,7 +107,7 @@ ASD 对近似 token 记 regret 预算
 
 ### 3.1 DSpark：置信度调度的半自回归投机解码
 
-方法基线arXiv:2607.05147 · DeepSeek-AI / 北京大学 · 下载 PDF (pp_pdf/2607.05147.pdf) · [论文页](https://arxiv.org/abs/2607.05147)
+方法基线arXiv:2607.05147 · DeepSeek-AI / 北京大学 · [下载 PDF](pp_pdf/2607.05147.pdf) · [论文页](https://arxiv.org/abs/2607.05147)
 
 **创新点先用一句话记住：**DSpark让草稿器既能“一口气往前猜”，又能“看着前一个猜测修正后一个”，并根据服务器忙闲决定让大模型检查多长。
 
@@ -131,7 +131,7 @@ ASD 对近似 token 记 regret 预算
 
 ### 3.2 V4 Tree Speculation：目标端树状核验
 
-V4 压缩状态适配arXiv:2609.24698 · 下载 PDF (pp_pdf/2609.24698.pdf) · [论文页](https://arxiv.org/abs/2609.24698)
+V4 压缩状态适配arXiv:2609.24698 · [下载 PDF](pp_pdf/2609.24698.pdf) · [论文页](https://arxiv.org/abs/2609.24698)
 
 **创新点先用一句话记住：**它把“猜一条长句子”改成“在容易出错的地方同时准备几个备选”，并专门处理 V4 压缩历史时每条备选路径都有自己状态的问题。
 
@@ -155,7 +155,7 @@ V4 压缩状态适配arXiv:2609.24698 · 下载 PDF (pp_pdf/2609.24698.pdf) · [
 
 ### 3.3 ASD：近似验证与可控 regret 预算
 
-可能改变 greedy 输出轨迹arXiv:2608.03447 · 下载 PDF (pp_pdf/2608.03447.pdf) · [论文页](https://arxiv.org/abs/2608.03447)
+可能改变 greedy 输出轨迹arXiv:2608.03447 · [下载 PDF](pp_pdf/2608.03447.pdf) · [论文页](https://arxiv.org/abs/2608.03447)
 
 **创新点先用一句话记住：**严格算法一旦发现第一个词没猜中，就把后面整段草稿丢掉；ASD允许在明确的“偏差额度”内接受少数近似词，从而捡回后面仍然正确的内容。
 
@@ -179,7 +179,7 @@ V4 压缩状态适配arXiv:2609.24698 · 下载 PDF (pp_pdf/2609.24698.pdf) · [
 
 ### 3.4 Adaptive DHiSparse：按负载分层放置 KV
 
-V4.1 直接测评arXiv:2610.13708 · 下载 PDF (pp_pdf/2610.13708.pdf) · [论文页](https://arxiv.org/abs/2610.13708)
+V4.1 直接测评arXiv:2610.13708 · [下载 PDF](pp_pdf/2610.13708.pdf) · [论文页](https://arxiv.org/abs/2610.13708)
 
 **创新点先用一句话记住：**它不要求把每个请求的全部历史一直塞进 GPU，而是看当前负载“有空就多留、拥挤就腾位置”，需要时再从主机内存精确取回。
 
@@ -199,7 +199,7 @@ GPU HBM像近手边的工作台，主机内存像旁边的储物架。传统全�
 
 ### 3.5 DFly2：草稿器复用目标稀疏注意力选择
 
-V4.1 直接测评arXiv:2611.34776 · 下载 PDF (pp_pdf/2611.34776.pdf) · [论文页](https://arxiv.org/abs/2611.34776)
+V4.1 直接测评arXiv:2611.34776 · [下载 PDF](pp_pdf/2611.34776.pdf) · [论文页](https://arxiv.org/abs/2611.34776)
 
 **创新点先用一句话记住：**V4.1目标已经替每个问题挑过“该看哪些历史位置”；DFly2让小草稿器直接沿用这份选择，不再自己存一份长历史或重新挑位置。
 
@@ -221,7 +221,7 @@ V4.1 直接测评arXiv:2611.34776 · 下载 PDF (pp_pdf/2611.34776.pdf) · [论�
 
 ### 3.6 Adversarial Speculative Reasoning：把核验位置用于推理
 
-V4.1 推理任务实测arXiv:2611.05345 · 下载 PDF (pp_pdf/2611.05345.pdf) · [论文页](https://arxiv.org/abs/2611.05345)
+V4.1 推理任务实测arXiv:2611.05345 · [下载 PDF](pp_pdf/2611.05345.pdf) · [论文页](https://arxiv.org/abs/2611.05345)
 
 **创新点先用一句话记住：**普通草稿器努力让所有 token 被接受；这篇反过来让关键决策处的草稿故意被拒绝，使目标模型在这些关键位置重新采样。
 
@@ -241,7 +241,7 @@ V4.1实现上，作者把 DSpark 推理模块转成可微训练形式，对 atte
 
 ### 3.7 PCTree：从 DSpark 线性链扩展到父条件树
 
-草稿端候选扩展arXiv:2608.02123 · 下载 PDF (pp_pdf/2608.02123.pdf) · [论文页](https://arxiv.org/abs/2608.02123)
+草稿端候选扩展arXiv:2608.02123 · [下载 PDF](pp_pdf/2608.02123.pdf) · [论文页](https://arxiv.org/abs/2608.02123)
 
 **创新点先用一句话记住：**DSpark知道“接下来该接什么词”取决于刚选了哪个词；PCTree把这个条件关系真的用起来，让每个分支父节点拥有自己的下一词候选。
 
@@ -261,7 +261,7 @@ PCTree把同一深度的多个实际父 token 一起送入预训练 Markov head�
 
 ### 3.8 DPara：让草稿计算与目标验证重叠
 
-执行调度/并行化arXiv:2609.27396 · 下载 PDF (pp_pdf/2609.27396.pdf) · [论文页](https://arxiv.org/abs/2609.27396)
+执行调度/并行化arXiv:2609.27396 · [下载 PDF](pp_pdf/2609.27396.pdf) · [论文页](https://arxiv.org/abs/2609.27396)
 
 **创新点先用一句话记住：**普通投机解码必须“先猜、再验”；DPara让目标模型验当前块时，草稿骨干就同时把下一轮所有可能情况预先算好，核验结束只需挑对的那一种。
 
@@ -281,7 +281,7 @@ DPara以 DSpark checkpoint为起点，微调并行骨干支持多个 anchor/接�
 
 ### 3.9 LongSpark：让草稿成本不随上下文变长
 
-长上下文草稿效率arXiv:2609.37029 · 下载 PDF (pp_pdf/2609.37029.pdf) · [论文页](https://arxiv.org/abs/2609.37029)
+长上下文草稿效率arXiv:2609.37029 · [下载 PDF](pp_pdf/2609.37029.pdf) · [论文页](https://arxiv.org/abs/2609.37029)
 
 **创新点先用一句话记住：**上下文变长时，很多草稿器要读的历史也跟着变长；LongSpark把整段历史压成固定大小的“近期细节 + 远程摘要 + 边界记忆”，让草稿成本基本不随上下文增长。
 
@@ -301,7 +301,7 @@ LongSpark把草稿侧要用的信息拆成多尺度视图：近期窗口保留�
 
 ### 3.10 Wavefront：低秩底稿 + 并行因果修正
 
-减少草稿头的串行开销arXiv:2611.31638 · 下载 PDF (pp_pdf/2611.31638.pdf) · [论文页](https://arxiv.org/abs/2611.31638)
+减少草稿头的串行开销arXiv:2611.31638 · [下载 PDF](pp_pdf/2611.31638.pdf) · [论文页](https://arxiv.org/abs/2611.31638)
 
 **创新点先用一句话记住：**Wavefront发现 DSpark 的大并行骨干像“快速打底稿”，真正决定很多最终候选的是后面的顺序修正头；因此它缩小底稿读出，再把顺序修正改成几轮并行更新。
 
@@ -321,7 +321,7 @@ DSpark的Markov head从左到右修正：第2个draft token依赖第1个已采�
 
 ### 3.11 DeepSeek-V4.1-Flash 技术报告：被优化的目标架构
 
-模型/系统背景，不是新投机算法arXiv:2609.19969 · 下载 PDF (pp_pdf/2609.19969.pdf) · 报告页 (https://arxiv.org/abs/2609.19969)
+模型/系统背景，不是新投机算法arXiv:2609.19969 · [下载 PDF](pp_pdf/2609.19969.pdf) · 报告页 (https://arxiv.org/abs/2609.19969)
 
 **创新点先用一句话记住：**这份报告的核心贡献不是另一种投机算法，而是造出一个“长上下文历史更省、预填充和解码工作分开安排”的目标模型，并把 DSpark 作为其配套草稿器。
 
@@ -604,5 +604,6 @@ LongSpark：这是草稿侧上下文压缩
 - Wavefront；2611.31638.pdf；链接
 
 引用关系核对：arXiv HTML 的 References 部分，核对至 2026-12-02。引文按 arXiv HTML 参考文献核对，截至 2026-12-02。主要来源：DSpark (https://arxiv.org/abs/2607.05147) · Tree speculation (https://arxiv.org/abs/2609.24698) · ASD (https://arxiv.org/abs/2608.03447) · Adaptive DHiSparse (https://arxiv.org/abs/2610.13708) · DFly2 (https://arxiv.org/abs/2611.34776) · DeepSeek V4.1 report (https://arxiv.org/abs/2609.19969). 结论根据论文摘要和正文方法/实验章节整理；适配建议属于基于这些论文的工程推论。
+
 
 
